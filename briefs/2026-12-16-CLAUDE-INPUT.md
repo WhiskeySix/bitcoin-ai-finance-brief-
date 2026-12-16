@@ -10,28 +10,28 @@ Open with a strong macro observation tying these together.
 
 ## 👀 YOU’LL HEAR THIS TODAY
 
-- [Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product](https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product)
+- [AI paper claims cryptographic advance, poses no immediate Bitcoin threat](https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- [Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?](https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography)
 - [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips)
 - [The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain](https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain)
-- [WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization](https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization)
-- [Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows](https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows)
-- [Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news](https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news)
+- [Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto](https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto)
+- [2026 in review: War in Iran, AI euphoria, and crypto capitulation](https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation)
 Write these as rapid-fire observations before the deep sections.
 
 ## 🟠 BITCOIN — WHAT PEOPLE ARE ACTUALLY TALKING ABOUT
 
-- [Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product](https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product)
+- [AI paper claims cryptographic advance, poses no immediate Bitcoin threat](https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+- [Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?](https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography)
 - [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips)
-- [The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain](https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain)
 
 ### TECHNICAL PICK (Explain simply — smart but busy reader)
-- [The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain](https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain)
+- [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips)
 
 ## 🤖 AI — WHAT PEOPLE ARE ACTUALLY TALKING ABOUT
 
 - [That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)
-- [AI Security Risks Have Created a ‘Closing Window of Peril’](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/)
-- [Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/)
+- [My AI Agents Are Starting to Anticipate My Needs And I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/)
+- [‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/)
 
 ### TECHNICAL PICK (Explain simply — smart but busy reader)
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
@@ -40,10 +40,10 @@ Write these as rapid-fire observations before the deep sections.
 
 - [New York Fed President Williams points to more rate hikes, cites AI's impact](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html)
 - [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html)
-- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html)
+- [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html)
 
 ### TECHNICAL PICK (Explain simply — smart but busy reader)
-- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html)
+- [Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken](https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html)
 
 ## 📊 CHART SIGNAL — WHAT SMART MONEY IS WATCHING
 
